@@ -1,6 +1,6 @@
 This is a wiki.
 
-Edit pages as you ways to improve the information on the event.
+Edit pages as you ways to improve the information on the event.  Pages you add, are automatically added to the sidebar at the right.
 
 Add your own resources, tips, and self-organized events.
 
