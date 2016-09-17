@@ -7,3 +7,5 @@
 * Initiative: Reddit /u/misterigl
 
 Test for Pascal.
+
+Works for Rich.
