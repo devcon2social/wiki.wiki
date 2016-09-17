@@ -1,0 +1,19 @@
+## Roaming 
+
+If you have a data subscription in Europe or US, this is the easiest and censorship-free, but terribly expensive.  Keep it as an option for cases of emergency.
+
+## Local sim-cards
+
+At the airport, the author saw several stands where they sold data SIM cards.  Do not jump onto the first one you encounter, that will probably be the most expensive option ;-).
+
+A China Unicom simcard for either 2 Gigabyte or 1 GigaByte + 100 minutes calling, will set you back only 150 RMB.  Note: passport registration is required.  Additionally, the local number will help you to get access to the many free wifi hotspots that require a local phone number to sign up.
+
+Simcards issued in Hong Kong are rumored to work in mainland China as well, and to give you censorship-free internet access. You need to pass by Hong Kong first however, or have someone get the card for you.
+
+## Connectivity/Great Firewall
+
+Several services are not accessible via local wifi or 3G/4G provided by mainland telcos.  You can get access still via a VPN, often however on a lower bandwidth.  Prepare by setting up several alternatives on your devices:
+* Freedome VPN by F-secure has a 5-day trial period (sign up for that)
+* ...
+
+An other option is to install shadowsocks on your own server (but make sure that server is reachable in the first place!)
