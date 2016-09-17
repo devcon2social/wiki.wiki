@@ -1,12 +1,12 @@
-This is a wiki.
+This is a wiki with some community-provided tips for participants of Devcon2.  We assume you have checked out the [offical event info and program](http://ethereumfoundation.org/devcon/). 
 
 Edit pages as you ways to improve the information on the event.  Pages you add, are automatically added to the sidebar at the right.
 
-Add your own resources, tips, and self-organized events.
+Add your own resources, tips, and self-organized meetups.
 
 You can [clone this wiki and read locally](https://help.github.com/articles/adding-and-editing-wiki-pages-locally/) if you fear losing connection.
 
-The wiki is a complement to the conversation rolling along in the various chat channels:
+The wiki tries to consolidate the need-to-know info from the conversations rolling along in the various chat channels:
 
 * Wechat Devcon2 channel: join via [this QR code](http://imgur.com/a/ADs3Z)
 * [Ethereum/Devcon2Social Gitter](https://gitter.im/ethereum/devcon2social): [login](https://gitter.im/ethereum/devcon2social) with your Github or Twitter account
