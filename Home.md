@@ -10,5 +10,4 @@ The wiki is a complement to the conversation rolling along in the various chat c
 
 * Wechat Devcon2 channel: join via [this QR code](http://imgur.com/a/ADs3Z)
 * [Ethereum/Devcon2Social Gitter](https://gitter.im/ethereum/devcon2social): [login](https://gitter.im/ethereum/devcon2social) with your Github or Twitter account
-* Reddit /r/ethereum
-    search for [devcon2](https://www.reddit.com/r/ethereum/search?q=devcon2&sort=new&restrict_sr=on)
+* Reddit /r/ethereum: search for [devcon2](https://www.reddit.com/r/ethereum/search?q=devcon2&sort=new&restrict_sr=on)
