@@ -14,6 +14,6 @@ Simcards issued in Hong Kong are rumored to work in mainland China as well, and 
 
 Several services are not accessible via local wifi or 3G/4G provided by mainland telcos.  You can get access still via a VPN, often however on a lower bandwidth.  Prepare by setting up several alternatives on your devices:
 * Freedome VPN by F-secure has a 5-day trial period (sign up for that)
-* ExpressVPN works great, even if you install it when already in Shanghai.
+* ExpressVPN works great, even if you install it when already in Shanghai. About 12$/month. Accept BTC
 
 An other option is to install shadowsocks on your own server (but make sure that server is reachable in the first place!)
