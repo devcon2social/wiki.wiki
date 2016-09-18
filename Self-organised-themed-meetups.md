@@ -1,3 +1,5 @@
+For people who want to gather about specific Ethereum-related topics like  basic income, stablecoins, MEW, BTCrelay...
+
 _Add location, time, contact channel and/or person here:_
 
 
