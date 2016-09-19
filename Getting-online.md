@@ -18,4 +18,6 @@ Several services are not accessible via local wifi or 3G/4G provided by mainland
 
 An other option is to install shadowsocks on your own server (but make sure that server is reachable in the first place!)
 
-Another option is `ssh -D 8765 me@somemachine.com` which starts a SOCKS5 server, on `localhost:8765`, you can then setup your system to use this proxy. On Mac, go to network settings, advanced, select the proxy. Be sure to add the machine to the proxy exceptions. (that being said, shadowsocks works much better).
+Another option is `ssh -D 8765 me@somemachine.com` which starts a SOCKS5 server, on `localhost:8765`, you can then setup your system to use this proxy. On Mac, go to network settings, advanced, select the proxy. Be sure to add the machine to the proxy exceptions. Then also change the DNS server to, say `8.8.8.8` (Google's). Instead of the hostname, you might want to use IP's (to avoid the DNS lookup and related issues).
+
+That being said, shadowsocks works much better and is easy to setup if you have some reachable VM somewhere.
