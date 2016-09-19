@@ -17,3 +17,5 @@ Several services are not accessible via local wifi or 3G/4G provided by mainland
 * ExpressVPN works great, even if you install it when already in Shanghai. About 12$/month. Accept BTC
 
 An other option is to install shadowsocks on your own server (but make sure that server is reachable in the first place!)
+
+Another option is `ssh -D 8765 me@somemachine.com` which starts a SOCKS5 server, on `localhost:8765`, you can then setup your system to use this proxy. On Mac, go to network settings, advanced, select the proxy. Be sure to add the machine to the proxy exceptions. (that being said, shadowsocks works much better).
